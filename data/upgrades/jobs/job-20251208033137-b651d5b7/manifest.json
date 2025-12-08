@@ -1,0 +1,88 @@
+{
+    "id": "job-20251208033137-b651d5b7",
+    "created_at": 1765164697,
+    "status": "success",
+    "options": {
+        "force": false,
+        "timeout": 30,
+        "overwrite": false,
+        "decisions": [],
+        "operation": "upgrade"
+    },
+    "log": "\/var\/www\/grav\/user\/data\/upgrades\/jobs\/job-20251208033137-b651d5b7\/worker.log",
+    "started_at": 1765164697,
+    "completed_at": 1765164699,
+    "updated_at": 1765164699,
+    "progress": {
+        "stage": "complete",
+        "message": "Upgrade complete.",
+        "percent": 100,
+        "timestamp": 1765164699,
+        "target_version": "1.8.0-beta.27",
+        "manifest": {
+            "id": "snapshot-20251208033138",
+            "created_at": 1765164699,
+            "source_version": "1.8.0-beta.25",
+            "target_version": "1.8.0-beta.27",
+            "php_version": "8.3.28",
+            "entries": [
+                "CHANGELOG.md",
+                "CODE_OF_CONDUCT.md",
+                "CONTRIBUTING.md",
+                "LICENSE.txt",
+                "README.md",
+                "SECURITY.md",
+                "assets",
+                "bin",
+                "composer.json",
+                "composer.lock",
+                "index.php",
+                "needs_fixing.txt",
+                "now.json",
+                "system",
+                "vendor",
+                "webserver-configs"
+            ],
+            "package_path": null,
+            "backup_path": "\/var\/www\/grav\/tmp\/grav-snapshots\/snapshot-20251208033138",
+            "operation": "upgrade",
+            "mode": "pre-upgrade"
+        },
+        "job_id": "job-20251208033137-b651d5b7"
+    },
+    "result": {
+        "status": "success",
+        "version": "1.8.0-beta.27",
+        "manifest": {
+            "id": "snapshot-20251208033138",
+            "created_at": 1765164699,
+            "source_version": "1.8.0-beta.25",
+            "target_version": "1.8.0-beta.27",
+            "php_version": "8.3.28",
+            "entries": [
+                "CHANGELOG.md",
+                "CODE_OF_CONDUCT.md",
+                "CONTRIBUTING.md",
+                "LICENSE.txt",
+                "README.md",
+                "SECURITY.md",
+                "assets",
+                "bin",
+                "composer.json",
+                "composer.lock",
+                "index.php",
+                "needs_fixing.txt",
+                "now.json",
+                "system",
+                "vendor",
+                "webserver-configs"
+            ],
+            "package_path": null,
+            "backup_path": "\/var\/www\/grav\/tmp\/grav-snapshots\/snapshot-20251208033138",
+            "operation": "upgrade",
+            "mode": "pre-upgrade"
+        },
+        "previous_version": "1.8.0-beta.25",
+        "context": "eyJtYW5pZmVzdCI6InVzZXJcL2RhdGFcL3VwZ3JhZGVzXC9qb2JzXC9qb2ItMjAyNTEyMDgwMzMxMzctYjY1MWQ1YjdcL21hbmlmZXN0Lmpzb24iLCJwcm9ncmVzcyI6InVzZXJcL2RhdGFcL3VwZ3JhZGVzXC9qb2JzXC9qb2ItMjAyNTEyMDgwMzMxMzctYjY1MWQ1YjdcL3Byb2dyZXNzLmpzb24ifQ=="
+    }
+}

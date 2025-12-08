@@ -1,0 +1,29 @@
+{
+    "id": "snapshot-20251208033138",
+    "created_at": 1765164699,
+    "source_version": "1.8.0-beta.25",
+    "target_version": "1.8.0-beta.27",
+    "php_version": "8.3.28",
+    "entries": [
+        "CHANGELOG.md",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "LICENSE.txt",
+        "README.md",
+        "SECURITY.md",
+        "assets",
+        "bin",
+        "composer.json",
+        "composer.lock",
+        "index.php",
+        "needs_fixing.txt",
+        "now.json",
+        "system",
+        "vendor",
+        "webserver-configs"
+    ],
+    "package_path": null,
+    "backup_path": "\/var\/www\/grav\/tmp\/grav-snapshots\/snapshot-20251208033138",
+    "operation": "upgrade",
+    "mode": "pre-upgrade"
+}

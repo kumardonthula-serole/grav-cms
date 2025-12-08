@@ -1,0 +1,29 @@
+{
+    "id": "job-20251208033032-9978bac9",
+    "created_at": 1765164632,
+    "status": "error",
+    "options": {
+        "force": false,
+        "timeout": 30,
+        "overwrite": false,
+        "decisions": [],
+        "operation": "upgrade"
+    },
+    "log": "\/var\/www\/grav\/user\/data\/upgrades\/jobs\/job-20251208033032-9978bac9\/worker.log",
+    "started_at": 1765164632,
+    "completed_at": 1765164634,
+    "updated_at": 1765164634,
+    "progress": {
+        "stage": "error",
+        "message": "Plugin\/theme updates required before upgrading Grav:\n  - admin (1.10.50 \u2192 1.11.0-beta.1)\n  - email (4.2.0 \u2192 4.2.1)\n  - flex-objects (1.3.7 \u2192 1.4.0-beta.1)",
+        "percent": null,
+        "timestamp": 1765164634,
+        "job_id": "job-20251208033032-9978bac9"
+    },
+    "error": "Plugin\/theme updates required before upgrading Grav:\n  - admin (1.10.50 \u2192 1.11.0-beta.1)\n  - email (4.2.0 \u2192 4.2.1)\n  - flex-objects (1.3.7 \u2192 1.4.0-beta.1)",
+    "result": {
+        "status": "error",
+        "message": "Plugin\/theme updates required before upgrading Grav:\n  - admin (1.10.50 \u2192 1.11.0-beta.1)\n  - email (4.2.0 \u2192 4.2.1)\n  - flex-objects (1.3.7 \u2192 1.4.0-beta.1)",
+        "context": "eyJtYW5pZmVzdCI6InVzZXJcL2RhdGFcL3VwZ3JhZGVzXC9qb2JzXC9qb2ItMjAyNTEyMDgwMzMwMzItOTk3OGJhYzlcL21hbmlmZXN0Lmpzb24iLCJwcm9ncmVzcyI6InVzZXJcL2RhdGFcL3VwZ3JhZGVzXC9qb2JzXC9qb2ItMjAyNTEyMDgwMzMwMzItOTk3OGJhYzlcL3Byb2dyZXNzLmpzb24ifQ=="
+    }
+}

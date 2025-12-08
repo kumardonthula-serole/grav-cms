@@ -1,0 +1,3 @@
+[2025-12-08T03:30:32+00:00] Job job-20251208033032-9978bac9 queued
+[2025-12-08T03:30:32+00:00] Command: nohup '/usr/bin/php' '/var/www/grav/bin/grav' safe-upgrade:run --job='job-20251208033032-9978bac9' >> '/var/www/grav/user/data/upgrades/jobs/job-20251208033032-9978bac9/worker.log' 2>&1 &
+  |- Using installer from update package

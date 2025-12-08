@@ -1,0 +1,7 @@
+{
+    "stage": "error",
+    "message": "Plugin\/theme updates required before upgrading Grav:\n  - admin (1.10.50 \u2192 1.11.0-beta.1)\n  - email (4.2.0 \u2192 4.2.1)\n  - flex-objects (1.3.7 \u2192 1.4.0-beta.1)",
+    "percent": null,
+    "timestamp": 1765164634,
+    "job_id": "job-20251208033032-9978bac9"
+}

@@ -1,0 +1,9 @@
+version: '1.2'
+timestamp: 1765164380
+count: 1
+index:
+  admin:
+    storage_key: admin
+    storage_timestamp: 1765164380
+    key: admin
+    email: kumaraswamy.donthula@serole.com
