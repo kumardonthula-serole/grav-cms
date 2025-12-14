@@ -1,0 +1,7 @@
+{
+    "stage": "error",
+    "message": "Plugin\/theme updates required before upgrading Grav:\n  - email (4.2.1 \u2192 4.2.2)",
+    "percent": null,
+    "timestamp": 1765511933,
+    "job_id": "job-20251212035850-ec2a073c"
+}

@@ -1,7 +1,7 @@
 {
     "scope": "core",
-    "target_version": "1.8.0-beta.27",
+    "target_version": "1.8.0-beta.28",
     "reason": "core-upgrade",
-    "created_at": 1765164697,
-    "expires_at": 1765769497
+    "created_at": 1765511930,
+    "expires_at": 1766116730
 }
